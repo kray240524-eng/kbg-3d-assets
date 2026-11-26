@@ -1,0 +1,3299 @@
+{
+  "baseUrl": "https://kray240524-eng.github.io/kbg-3d-assets",
+  "generatedAt": "2026-11-26T16:00:16.373Z",
+  "totalModels": 654,
+  "credits": {
+    "cc0": "Quaternius & Kenney assets are CC0 (no attribution required).",
+    "ccBy": "If using hero_props/motorcycle.glb or Poly by Google city props, add \"3D props: Poly by Google via Poly Pizza (CC-BY)\" in description."
+  },
+  "categories": {
+    "hero_props": [
+      {
+        "name": "dragon",
+        "path": "models/hero_props/dragon.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "castle_fortress",
+        "path": "models/hero_props/castle_fortress.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "motorcycle",
+        "path": "models/hero_props/motorcycle.glb",
+        "license": "CC-BY (Poly by Google)"
+      }
+    ],
+    "city": [
+      {
+        "name": "1994_nissan_180mx",
+        "path": "models/city/1994_nissan_180mx.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "2015_dodge_challenger",
+        "path": "models/city/2015_dodge_challenger.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "apartment_building",
+        "path": "models/city/apartment_building.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "bar",
+        "path": "models/city/bar.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "bike_warning_road_sign",
+        "path": "models/city/bike_warning_road_sign.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "billboard",
+        "path": "models/city/billboard.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "building",
+        "path": "models/city/building.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "bus_stop_sign",
+        "path": "models/city/bus_stop_sign.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "business_man",
+        "path": "models/city/business_man.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "car_model",
+        "path": "models/city/car_model.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "car_unqqkultru",
+        "path": "models/city/car_unqqkultru.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "car",
+        "path": "models/city/car.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "casual_character",
+        "path": "models/city/casual_character.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "convertible",
+        "path": "models/city/convertible.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "hospital",
+        "path": "models/city/hospital.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "hotel_building",
+        "path": "models/city/hotel_building.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "house_with_driveway",
+        "path": "models/city/house_with_driveway.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "large_building_ppwtreejxg",
+        "path": "models/city/large_building_ppwtreejxg.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "large_building",
+        "path": "models/city/large_building.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "man",
+        "path": "models/city/man.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "mitsubishi_l200",
+        "path": "models/city/mitsubishi_l200.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "nissan_gtr",
+        "path": "models/city/nissan_gtr.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "path_straight",
+        "path": "models/city/path_straight.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "police_car",
+        "path": "models/city/police_car.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "punk",
+        "path": "models/city/punk.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "road_bits",
+        "path": "models/city/road_bits.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "suv",
+        "path": "models/city/suv.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "skyscraper",
+        "path": "models/city/skyscraper.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "stop_sign",
+        "path": "models/city/stop_sign.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "suit",
+        "path": "models/city/suit.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "town_house",
+        "path": "models/city/town_house.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "traffic_light_q6k7izx6yd",
+        "path": "models/city/traffic_light_q6k7izx6yd.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "traffic_light",
+        "path": "models/city/traffic_light.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "woman",
+        "path": "models/city/woman.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "worker_yg2bqzo6hj",
+        "path": "models/city/worker_yg2bqzo6hj.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      },
+      {
+        "name": "worker",
+        "path": "models/city/worker.glb",
+        "license": "CC0 / CC-BY (Poly Pizza)"
+      }
+    ],
+    "cars_quaternius": [
+      {
+        "name": "car_unqqkultru",
+        "path": "models/cars_quaternius/car_unqqkultru.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "car",
+        "path": "models/cars_quaternius/car.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "police_car",
+        "path": "models/cars_quaternius/police_car.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "suv",
+        "path": "models/cars_quaternius/suv.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "sports_car_1mkmfkaz5v",
+        "path": "models/cars_quaternius/sports_car_1mkmfkaz5v.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "sports_car",
+        "path": "models/cars_quaternius/sports_car.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "taxi",
+        "path": "models/cars_quaternius/taxi.glb",
+        "license": "CC0 (Quaternius)"
+      }
+    ],
+    "cars_kenney": [
+      {
+        "name": "ambulance",
+        "path": "models/cars_kenney/ambulance.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "box",
+        "path": "models/cars_kenney/box.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "cone_flat",
+        "path": "models/cars_kenney/cone_flat.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "cone",
+        "path": "models/cars_kenney/cone.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_bolt",
+        "path": "models/cars_kenney/debris_bolt.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_bumper",
+        "path": "models/cars_kenney/debris_bumper.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_door_window",
+        "path": "models/cars_kenney/debris_door_window.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_door",
+        "path": "models/cars_kenney/debris_door.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_drivetrain_axle",
+        "path": "models/cars_kenney/debris_drivetrain_axle.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_drivetrain",
+        "path": "models/cars_kenney/debris_drivetrain.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_nut",
+        "path": "models/cars_kenney/debris_nut.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_plate_a",
+        "path": "models/cars_kenney/debris_plate_a.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_plate_b",
+        "path": "models/cars_kenney/debris_plate_b.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_plate_small_a",
+        "path": "models/cars_kenney/debris_plate_small_a.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_plate_small_b",
+        "path": "models/cars_kenney/debris_plate_small_b.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_spoiler_a",
+        "path": "models/cars_kenney/debris_spoiler_a.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_spoiler_b",
+        "path": "models/cars_kenney/debris_spoiler_b.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "debris_tire",
+        "path": "models/cars_kenney/debris_tire.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "delivery_flat",
+        "path": "models/cars_kenney/delivery_flat.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "delivery",
+        "path": "models/cars_kenney/delivery.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "firetruck",
+        "path": "models/cars_kenney/firetruck.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "garbage_truck",
+        "path": "models/cars_kenney/garbage_truck.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "hatchback_sports",
+        "path": "models/cars_kenney/hatchback_sports.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "kart_oobi",
+        "path": "models/cars_kenney/kart_oobi.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "kart_oodi",
+        "path": "models/cars_kenney/kart_oodi.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "kart_ooli",
+        "path": "models/cars_kenney/kart_ooli.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "kart_oopi",
+        "path": "models/cars_kenney/kart_oopi.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "kart_oozi",
+        "path": "models/cars_kenney/kart_oozi.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "police",
+        "path": "models/cars_kenney/police.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "race_future",
+        "path": "models/cars_kenney/race_future.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "race",
+        "path": "models/cars_kenney/race.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "sedan_sports",
+        "path": "models/cars_kenney/sedan_sports.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "sedan",
+        "path": "models/cars_kenney/sedan.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "suv_luxury",
+        "path": "models/cars_kenney/suv_luxury.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "suv",
+        "path": "models/cars_kenney/suv.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "taxi",
+        "path": "models/cars_kenney/taxi.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tractor_police",
+        "path": "models/cars_kenney/tractor_police.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tractor_shovel",
+        "path": "models/cars_kenney/tractor_shovel.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tractor",
+        "path": "models/cars_kenney/tractor.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "truck_flat",
+        "path": "models/cars_kenney/truck_flat.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "truck",
+        "path": "models/cars_kenney/truck.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "van",
+        "path": "models/cars_kenney/van.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wheel_dark",
+        "path": "models/cars_kenney/wheel_dark.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wheel_default",
+        "path": "models/cars_kenney/wheel_default.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wheel_racing",
+        "path": "models/cars_kenney/wheel_racing.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wheel_tractor_back",
+        "path": "models/cars_kenney/wheel_tractor_back.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wheel_tractor_dark_back",
+        "path": "models/cars_kenney/wheel_tractor_dark_back.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wheel_tractor_dark_front",
+        "path": "models/cars_kenney/wheel_tractor_dark_front.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wheel_tractor_front",
+        "path": "models/cars_kenney/wheel_tractor_front.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wheel_truck",
+        "path": "models/cars_kenney/wheel_truck.glb",
+        "license": "CC0 (Kenney)"
+      }
+    ],
+    "castles_kenney": [
+      {
+        "name": "bridge_draw",
+        "path": "models/castles_kenney/bridge_draw.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "bridge_straight_pillar",
+        "path": "models/castles_kenney/bridge_straight_pillar.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "bridge_straight",
+        "path": "models/castles_kenney/bridge_straight.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "door",
+        "path": "models/castles_kenney/door.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "flag_banner_long",
+        "path": "models/castles_kenney/flag_banner_long.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "flag_banner_short",
+        "path": "models/castles_kenney/flag_banner_short.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "flag_pennant",
+        "path": "models/castles_kenney/flag_pennant.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "flag_wide",
+        "path": "models/castles_kenney/flag_wide.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "flag",
+        "path": "models/castles_kenney/flag.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "gate",
+        "path": "models/castles_kenney/gate.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "ground_hills",
+        "path": "models/castles_kenney/ground_hills.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "ground",
+        "path": "models/castles_kenney/ground.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "metal_gate",
+        "path": "models/castles_kenney/metal_gate.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "rocks_large",
+        "path": "models/castles_kenney/rocks_large.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "rocks_small",
+        "path": "models/castles_kenney/rocks_small.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "siege_ballista_demolished",
+        "path": "models/castles_kenney/siege_ballista_demolished.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "siege_ballista",
+        "path": "models/castles_kenney/siege_ballista.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "siege_catapult_demolished",
+        "path": "models/castles_kenney/siege_catapult_demolished.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "siege_catapult",
+        "path": "models/castles_kenney/siege_catapult.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "siege_ram_demolished",
+        "path": "models/castles_kenney/siege_ram_demolished.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "siege_ram",
+        "path": "models/castles_kenney/siege_ram.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "siege_tower_demolished",
+        "path": "models/castles_kenney/siege_tower_demolished.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "siege_tower",
+        "path": "models/castles_kenney/siege_tower.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "siege_trebuchet_demolished",
+        "path": "models/castles_kenney/siege_trebuchet_demolished.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "siege_trebuchet",
+        "path": "models/castles_kenney/siege_trebuchet.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_stone_square",
+        "path": "models/castles_kenney/stairs_stone_square.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_stone",
+        "path": "models/castles_kenney/stairs_stone.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_base",
+        "path": "models/castles_kenney/tower_base.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_hexagon_base",
+        "path": "models/castles_kenney/tower_hexagon_base.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_hexagon_mid",
+        "path": "models/castles_kenney/tower_hexagon_mid.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_hexagon_roof_secondary",
+        "path": "models/castles_kenney/tower_hexagon_roof_secondary.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_hexagon_roof",
+        "path": "models/castles_kenney/tower_hexagon_roof.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_hexagon_top_wood",
+        "path": "models/castles_kenney/tower_hexagon_top_wood.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_hexagon_top",
+        "path": "models/castles_kenney/tower_hexagon_top.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_slant_roof",
+        "path": "models/castles_kenney/tower_slant_roof.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_arch",
+        "path": "models/castles_kenney/tower_square_arch.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_base_border",
+        "path": "models/castles_kenney/tower_square_base_border.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_base_color",
+        "path": "models/castles_kenney/tower_square_base_color.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_base",
+        "path": "models/castles_kenney/tower_square_base.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_mid_color",
+        "path": "models/castles_kenney/tower_square_mid_color.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_mid_door",
+        "path": "models/castles_kenney/tower_square_mid_door.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_mid_open_simple",
+        "path": "models/castles_kenney/tower_square_mid_open_simple.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_mid_open",
+        "path": "models/castles_kenney/tower_square_mid_open.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_mid_windows",
+        "path": "models/castles_kenney/tower_square_mid_windows.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_mid",
+        "path": "models/castles_kenney/tower_square_mid.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_roof",
+        "path": "models/castles_kenney/tower_square_roof.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_top_color",
+        "path": "models/castles_kenney/tower_square_top_color.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_top_roof_high_windows",
+        "path": "models/castles_kenney/tower_square_top_roof_high_windows.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_top_roof_high",
+        "path": "models/castles_kenney/tower_square_top_roof_high.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_top_roof_rounded",
+        "path": "models/castles_kenney/tower_square_top_roof_rounded.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_top_roof",
+        "path": "models/castles_kenney/tower_square_top_roof.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square_top",
+        "path": "models/castles_kenney/tower_square_top.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_square",
+        "path": "models/castles_kenney/tower_square.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tower_top",
+        "path": "models/castles_kenney/tower_top.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tree_large",
+        "path": "models/castles_kenney/tree_large.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tree_log",
+        "path": "models/castles_kenney/tree_log.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tree_small",
+        "path": "models/castles_kenney/tree_small.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tree_trunk",
+        "path": "models/castles_kenney/tree_trunk.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_corner_half_tower",
+        "path": "models/castles_kenney/wall_corner_half_tower.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_corner_half",
+        "path": "models/castles_kenney/wall_corner_half.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_corner_slant",
+        "path": "models/castles_kenney/wall_corner_slant.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_corner",
+        "path": "models/castles_kenney/wall_corner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_doorway",
+        "path": "models/castles_kenney/wall_doorway.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_half_modular",
+        "path": "models/castles_kenney/wall_half_modular.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_half",
+        "path": "models/castles_kenney/wall_half.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_narrow_corner",
+        "path": "models/castles_kenney/wall_narrow_corner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_narrow_gate",
+        "path": "models/castles_kenney/wall_narrow_gate.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_narrow_stairs_rail",
+        "path": "models/castles_kenney/wall_narrow_stairs_rail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_narrow_stairs",
+        "path": "models/castles_kenney/wall_narrow_stairs.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_narrow_wood_fence",
+        "path": "models/castles_kenney/wall_narrow_wood_fence.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_narrow_wood",
+        "path": "models/castles_kenney/wall_narrow_wood.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_narrow",
+        "path": "models/castles_kenney/wall_narrow.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_pillar",
+        "path": "models/castles_kenney/wall_pillar.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_stud",
+        "path": "models/castles_kenney/wall_stud.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_to_narrow",
+        "path": "models/castles_kenney/wall_to_narrow.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall",
+        "path": "models/castles_kenney/wall.glb",
+        "license": "CC0 (Kenney)"
+      }
+    ],
+    "fantasy_town": [
+      {
+        "name": "balcony_wall_fence",
+        "path": "models/fantasy_town/balcony_wall_fence.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "balcony_wall",
+        "path": "models/fantasy_town/balcony_wall.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "banner_green",
+        "path": "models/fantasy_town/banner_green.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "banner_red",
+        "path": "models/fantasy_town/banner_red.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "blade",
+        "path": "models/fantasy_town/blade.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "cart_high",
+        "path": "models/fantasy_town/cart_high.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "cart",
+        "path": "models/fantasy_town/cart.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "chimney_base",
+        "path": "models/fantasy_town/chimney_base.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "chimney_top",
+        "path": "models/fantasy_town/chimney_top.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "chimney",
+        "path": "models/fantasy_town/chimney.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fence_broken",
+        "path": "models/fantasy_town/fence_broken.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fence_curved",
+        "path": "models/fantasy_town/fence_curved.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fence_gate",
+        "path": "models/fantasy_town/fence_gate.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fence",
+        "path": "models/fantasy_town/fence.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fountain_center",
+        "path": "models/fantasy_town/fountain_center.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fountain_corner_inner_square",
+        "path": "models/fantasy_town/fountain_corner_inner_square.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fountain_corner_inner",
+        "path": "models/fantasy_town/fountain_corner_inner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fountain_corner",
+        "path": "models/fantasy_town/fountain_corner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fountain_curved",
+        "path": "models/fantasy_town/fountain_curved.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fountain_edge",
+        "path": "models/fantasy_town/fountain_edge.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fountain_round_detail",
+        "path": "models/fantasy_town/fountain_round_detail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fountain_round",
+        "path": "models/fantasy_town/fountain_round.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fountain_square_detail",
+        "path": "models/fantasy_town/fountain_square_detail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "fountain_square",
+        "path": "models/fantasy_town/fountain_square.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "hedge_curved",
+        "path": "models/fantasy_town/hedge_curved.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "hedge_gate",
+        "path": "models/fantasy_town/hedge_gate.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "hedge_large_curved",
+        "path": "models/fantasy_town/hedge_large_curved.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "hedge_large_gate",
+        "path": "models/fantasy_town/hedge_large_gate.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "hedge_large",
+        "path": "models/fantasy_town/hedge_large.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "hedge",
+        "path": "models/fantasy_town/hedge.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "lantern",
+        "path": "models/fantasy_town/lantern.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "overhang",
+        "path": "models/fantasy_town/overhang.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "pillar_stone",
+        "path": "models/fantasy_town/pillar_stone.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "pillar_wood",
+        "path": "models/fantasy_town/pillar_wood.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "planks_half",
+        "path": "models/fantasy_town/planks_half.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "planks_opening",
+        "path": "models/fantasy_town/planks_opening.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "planks",
+        "path": "models/fantasy_town/planks.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "poles_horizontal",
+        "path": "models/fantasy_town/poles_horizontal.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "poles",
+        "path": "models/fantasy_town/poles.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "road_bend",
+        "path": "models/fantasy_town/road_bend.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "road_corner_inner",
+        "path": "models/fantasy_town/road_corner_inner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "road_corner",
+        "path": "models/fantasy_town/road_corner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "road_curb_end",
+        "path": "models/fantasy_town/road_curb_end.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "road_curb",
+        "path": "models/fantasy_town/road_curb.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "road_edge_slope",
+        "path": "models/fantasy_town/road_edge_slope.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "road_edge",
+        "path": "models/fantasy_town/road_edge.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "road_slope",
+        "path": "models/fantasy_town/road_slope.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "road",
+        "path": "models/fantasy_town/road.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "rock_large",
+        "path": "models/fantasy_town/rock_large.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "rock_small",
+        "path": "models/fantasy_town/rock_small.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "rock_wide",
+        "path": "models/fantasy_town/rock_wide.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_corner_inner",
+        "path": "models/fantasy_town/roof_corner_inner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_corner_round",
+        "path": "models/fantasy_town/roof_corner_round.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_corner",
+        "path": "models/fantasy_town/roof_corner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_flat",
+        "path": "models/fantasy_town/roof_flat.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_gable_detail",
+        "path": "models/fantasy_town/roof_gable_detail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_gable_end",
+        "path": "models/fantasy_town/roof_gable_end.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_gable_top",
+        "path": "models/fantasy_town/roof_gable_top.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_gable",
+        "path": "models/fantasy_town/roof_gable.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_corner_round",
+        "path": "models/fantasy_town/roof_high_corner_round.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_corner",
+        "path": "models/fantasy_town/roof_high_corner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_cornerinner",
+        "path": "models/fantasy_town/roof_high_cornerinner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_flat",
+        "path": "models/fantasy_town/roof_high_flat.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_gable_detail",
+        "path": "models/fantasy_town/roof_high_gable_detail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_gable_end",
+        "path": "models/fantasy_town/roof_high_gable_end.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_gable_top",
+        "path": "models/fantasy_town/roof_high_gable_top.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_gable",
+        "path": "models/fantasy_town/roof_high_gable.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_left",
+        "path": "models/fantasy_town/roof_high_left.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_point",
+        "path": "models/fantasy_town/roof_high_point.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_right",
+        "path": "models/fantasy_town/roof_high_right.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high_window",
+        "path": "models/fantasy_town/roof_high_window.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_high",
+        "path": "models/fantasy_town/roof_high.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_left",
+        "path": "models/fantasy_town/roof_left.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_point",
+        "path": "models/fantasy_town/roof_point.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_right",
+        "path": "models/fantasy_town/roof_right.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof_window",
+        "path": "models/fantasy_town/roof_window.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "roof",
+        "path": "models/fantasy_town/roof.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_full_corner_inner",
+        "path": "models/fantasy_town/stairs_full_corner_inner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_full_corner_outer",
+        "path": "models/fantasy_town/stairs_full_corner_outer.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_full",
+        "path": "models/fantasy_town/stairs_full.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_stone_corner",
+        "path": "models/fantasy_town/stairs_stone_corner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_stone_handrail",
+        "path": "models/fantasy_town/stairs_stone_handrail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_stone_round",
+        "path": "models/fantasy_town/stairs_stone_round.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_stone",
+        "path": "models/fantasy_town/stairs_stone.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_wide_stone_handrail",
+        "path": "models/fantasy_town/stairs_wide_stone_handrail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_wide_stone",
+        "path": "models/fantasy_town/stairs_wide_stone.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_wide_wood_handrail",
+        "path": "models/fantasy_town/stairs_wide_wood_handrail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_wide_wood",
+        "path": "models/fantasy_town/stairs_wide_wood.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_wood_handrail",
+        "path": "models/fantasy_town/stairs_wood_handrail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stairs_wood",
+        "path": "models/fantasy_town/stairs_wood.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stall_bench",
+        "path": "models/fantasy_town/stall_bench.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stall_green",
+        "path": "models/fantasy_town/stall_green.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stall_red",
+        "path": "models/fantasy_town/stall_red.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stall_stool",
+        "path": "models/fantasy_town/stall_stool.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "stall",
+        "path": "models/fantasy_town/stall.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tree_crooked",
+        "path": "models/fantasy_town/tree_crooked.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tree_high_crooked",
+        "path": "models/fantasy_town/tree_high_crooked.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tree_high_round",
+        "path": "models/fantasy_town/tree_high_round.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tree_high",
+        "path": "models/fantasy_town/tree_high.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "tree",
+        "path": "models/fantasy_town/tree.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_arch_top_detail",
+        "path": "models/fantasy_town/wall_arch_top_detail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_arch_top",
+        "path": "models/fantasy_town/wall_arch_top.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_arch",
+        "path": "models/fantasy_town/wall_arch.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_block_half",
+        "path": "models/fantasy_town/wall_block_half.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_block",
+        "path": "models/fantasy_town/wall_block.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_broken",
+        "path": "models/fantasy_town/wall_broken.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_corner_detail",
+        "path": "models/fantasy_town/wall_corner_detail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_corner_diagonal_half",
+        "path": "models/fantasy_town/wall_corner_diagonal_half.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_corner_diagonal",
+        "path": "models/fantasy_town/wall_corner_diagonal.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_corner_edge",
+        "path": "models/fantasy_town/wall_corner_edge.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_corner",
+        "path": "models/fantasy_town/wall_corner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_curved",
+        "path": "models/fantasy_town/wall_curved.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_detail_cross",
+        "path": "models/fantasy_town/wall_detail_cross.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_detail_diagonal",
+        "path": "models/fantasy_town/wall_detail_diagonal.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_detail_horizontal",
+        "path": "models/fantasy_town/wall_detail_horizontal.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_diagonal",
+        "path": "models/fantasy_town/wall_diagonal.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_door",
+        "path": "models/fantasy_town/wall_door.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_doorway_base",
+        "path": "models/fantasy_town/wall_doorway_base.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_doorway_round",
+        "path": "models/fantasy_town/wall_doorway_round.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_doorway_square_wide_curved",
+        "path": "models/fantasy_town/wall_doorway_square_wide_curved.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_doorway_square_wide",
+        "path": "models/fantasy_town/wall_doorway_square_wide.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_doorway_square",
+        "path": "models/fantasy_town/wall_doorway_square.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_half",
+        "path": "models/fantasy_town/wall_half.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_rounded",
+        "path": "models/fantasy_town/wall_rounded.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_side",
+        "path": "models/fantasy_town/wall_side.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_slope",
+        "path": "models/fantasy_town/wall_slope.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_window_glass",
+        "path": "models/fantasy_town/wall_window_glass.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_window_round",
+        "path": "models/fantasy_town/wall_window_round.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_window_shutters",
+        "path": "models/fantasy_town/wall_window_shutters.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_window_small",
+        "path": "models/fantasy_town/wall_window_small.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_window_stone",
+        "path": "models/fantasy_town/wall_window_stone.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_arch_top_detail",
+        "path": "models/fantasy_town/wall_wood_arch_top_detail.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_arch_top",
+        "path": "models/fantasy_town/wall_wood_arch_top.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_arch",
+        "path": "models/fantasy_town/wall_wood_arch.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_block_half",
+        "path": "models/fantasy_town/wall_wood_block_half.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_block",
+        "path": "models/fantasy_town/wall_wood_block.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_broken",
+        "path": "models/fantasy_town/wall_wood_broken.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_corner_diagonal_half",
+        "path": "models/fantasy_town/wall_wood_corner_diagonal_half.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_corner_diagonal",
+        "path": "models/fantasy_town/wall_wood_corner_diagonal.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_corner_edge",
+        "path": "models/fantasy_town/wall_wood_corner_edge.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_corner",
+        "path": "models/fantasy_town/wall_wood_corner.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_curved",
+        "path": "models/fantasy_town/wall_wood_curved.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_detail_cross",
+        "path": "models/fantasy_town/wall_wood_detail_cross.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_detail_diagonal",
+        "path": "models/fantasy_town/wall_wood_detail_diagonal.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_detail_horizontal",
+        "path": "models/fantasy_town/wall_wood_detail_horizontal.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_diagonal",
+        "path": "models/fantasy_town/wall_wood_diagonal.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_door",
+        "path": "models/fantasy_town/wall_wood_door.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_doorway_base",
+        "path": "models/fantasy_town/wall_wood_doorway_base.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_doorway_round",
+        "path": "models/fantasy_town/wall_wood_doorway_round.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_doorway_square_wide_curved",
+        "path": "models/fantasy_town/wall_wood_doorway_square_wide_curved.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_doorway_square_wide",
+        "path": "models/fantasy_town/wall_wood_doorway_square_wide.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_doorway_square",
+        "path": "models/fantasy_town/wall_wood_doorway_square.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_half",
+        "path": "models/fantasy_town/wall_wood_half.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_rounded",
+        "path": "models/fantasy_town/wall_wood_rounded.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_side",
+        "path": "models/fantasy_town/wall_wood_side.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_slope",
+        "path": "models/fantasy_town/wall_wood_slope.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_window_glass",
+        "path": "models/fantasy_town/wall_wood_window_glass.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_window_round",
+        "path": "models/fantasy_town/wall_wood_window_round.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_window_shutters",
+        "path": "models/fantasy_town/wall_wood_window_shutters.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_window_small",
+        "path": "models/fantasy_town/wall_wood_window_small.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood_window_stone",
+        "path": "models/fantasy_town/wall_wood_window_stone.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall_wood",
+        "path": "models/fantasy_town/wall_wood.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wall",
+        "path": "models/fantasy_town/wall.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "watermill_wide",
+        "path": "models/fantasy_town/watermill_wide.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "watermill",
+        "path": "models/fantasy_town/watermill.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "wheel",
+        "path": "models/fantasy_town/wheel.glb",
+        "license": "CC0 (Kenney)"
+      },
+      {
+        "name": "windmill",
+        "path": "models/fantasy_town/windmill.glb",
+        "license": "CC0 (Kenney)"
+      }
+    ],
+    "monsters": [
+      {
+        "name": "alien_rrlisqbp7r",
+        "path": "models/monsters/alien_rrlisqbp7r.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "alien",
+        "path": "models/monsters/alien.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "alpaking_evolved",
+        "path": "models/monsters/alpaking_evolved.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "alpaking",
+        "path": "models/monsters/alpaking.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "armabee_evolved",
+        "path": "models/monsters/armabee_evolved.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "armabee",
+        "path": "models/monsters/armabee.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "birb",
+        "path": "models/monsters/birb.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "blue_demon",
+        "path": "models/monsters/blue_demon.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bunny",
+        "path": "models/monsters/bunny.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "cactoro_ign9lhdama",
+        "path": "models/monsters/cactoro_ign9lhdama.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "cactoro",
+        "path": "models/monsters/cactoro.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "cat",
+        "path": "models/monsters/cat.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "chicken",
+        "path": "models/monsters/chicken.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "demon_lnfizikv4o",
+        "path": "models/monsters/demon_lnfizikv4o.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "demon",
+        "path": "models/monsters/demon.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "dino",
+        "path": "models/monsters/dino.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "dragon_evolved",
+        "path": "models/monsters/dragon_evolved.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "dragon",
+        "path": "models/monsters/dragon.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "fish_ypeyhcimab",
+        "path": "models/monsters/fish_ypeyhcimab.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "fish",
+        "path": "models/monsters/fish.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "frog",
+        "path": "models/monsters/frog.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "ghost_skull",
+        "path": "models/monsters/ghost_skull.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "ghost",
+        "path": "models/monsters/ghost.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "glub_evolved",
+        "path": "models/monsters/glub_evolved.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "glub",
+        "path": "models/monsters/glub.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "goleling_evolved",
+        "path": "models/monsters/goleling_evolved.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "goleling",
+        "path": "models/monsters/goleling.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "green_blob",
+        "path": "models/monsters/green_blob.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "green_spiky_blob",
+        "path": "models/monsters/green_spiky_blob.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "hywirl",
+        "path": "models/monsters/hywirl.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "monkroose",
+        "path": "models/monsters/monkroose.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "mushnub_evolved",
+        "path": "models/monsters/mushnub_evolved.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "mushnub",
+        "path": "models/monsters/mushnub.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "mushroom_king",
+        "path": "models/monsters/mushroom_king.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "ninja_xgymedpftu",
+        "path": "models/monsters/ninja_xgymedpftu.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "ninja",
+        "path": "models/monsters/ninja.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "orc_enemy",
+        "path": "models/monsters/orc_enemy.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "orc",
+        "path": "models/monsters/orc.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "pigeon",
+        "path": "models/monsters/pigeon.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "pink_blob",
+        "path": "models/monsters/pink_blob.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "squidle",
+        "path": "models/monsters/squidle.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "tribal",
+        "path": "models/monsters/tribal.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wizard",
+        "path": "models/monsters/wizard.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "yeti_cerhrn8hhe",
+        "path": "models/monsters/yeti_cerhrn8hhe.glb",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "yeti",
+        "path": "models/monsters/yeti.glb",
+        "license": "CC0 (Quaternius)"
+      }
+    ],
+    "medieval_village": [
+      {
+        "name": "balcony_cross_corner",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Balcony_Cross_Corner.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "balcony_cross_straight",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Balcony_Cross_Straight.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "balcony_simple_corner",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Balcony_Simple_Corner.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "balcony_simple_straight",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Balcony_Simple_Straight.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "corner_exteriorwide_brick",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Corner_ExteriorWide_Brick.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "corner_exteriorwide_wood",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Corner_ExteriorWide_Wood.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "corner_exterior_brick",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Corner_Exterior_Brick.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "corner_exterior_topdown",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Corner_Exterior_TopDown.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "corner_exterior_toponly",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Corner_Exterior_TopOnly.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "corner_exterior_wood",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Corner_Exterior_Wood.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "corner_interior_big",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Corner_Interior_Big.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "corner_interior_small",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Corner_Interior_Small.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "doorframe_flat_brick",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/DoorFrame_Flat_Brick.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "doorframe_flat_wooddark",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/DoorFrame_Flat_WoodDark.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "doorframe_round_brick",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/DoorFrame_Round_Brick.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "doorframe_round_wooddark",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/DoorFrame_Round_WoodDark.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "door_1_flat",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Door_1_Flat.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "door_1_round",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Door_1_Round.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "door_2_flat",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Door_2_Flat.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "door_2_round",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Door_2_Round.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "door_4_flat",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Door_4_Flat.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "door_4_round",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Door_4_Round.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "door_8_flat",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Door_8_Flat.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "door_8_round",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Door_8_Round.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_brick",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_Brick.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_redbrick",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_RedBrick.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_unevenbrick",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_UnevenBrick.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_wooddark",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_wooddark_half1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark_Half1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_wooddark_half2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark_Half2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_wooddark_half3",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark_Half3.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_wooddark_overhangcorner",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark_OverhangCorner.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_wooddark_overhangcorner2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark_OverhangCorner2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_woodlight",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_WoodLight.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_woodlight_overhangcorner",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_WoodLight_OverhangCorner.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "floor_woodlight_overhangcorner2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Floor_WoodLight_OverhangCorner2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "holecover_90angle",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/HoleCover_90Angle.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "holecover_90half",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/HoleCover_90Half.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "holecover_90stairs",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/HoleCover_90Stairs.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "holecover_straight",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/HoleCover_Straight.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "holecover_straighthalf",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/HoleCover_StraightHalf.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_plaster_corner",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Plaster_Corner.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_plaster_corner_front",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Plaster_Corner_Front.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_plaster_long",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Plaster_Long.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_plaster_short",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Plaster_Short.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_roofincline_plaster",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_RoofIncline_Plaster.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_roofincline_unevenbricks",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_RoofIncline_UnevenBricks.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_roof_plaster",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Roof_Plaster.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_roof_unevenbricks",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Roof_UnevenBricks.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_side_plaster_long_l",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_Plaster_Long_L.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_side_plaster_long_r",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_Plaster_Long_R.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_side_plaster_short_l",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_Plaster_Short_L.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_side_plaster_short_r",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_Plaster_Short_R.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_side_unevenbrick_long_l",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_UnevenBrick_Long_L.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_side_unevenbrick_long_r",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_UnevenBrick_Long_R.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_side_unevenbrick_short_l",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_UnevenBrick_Short_L.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_side_unevenbrick_short_r",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_UnevenBrick_Short_R.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_unevenbrick_corner",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Corner.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_unevenbrick_corner_front",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Corner_Front.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_unevenbrick_long",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Long.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "overhang_unevenbrick_short",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Short.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_brick1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Brick1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_brick2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Brick2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_brick3",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Brick3.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_brick4",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Brick4.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_chimney",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Chimney.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_chimney2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Chimney2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_crate",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Crate.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_exteriorborder_corner",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_ExteriorBorder_Corner.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_exteriorborder_straight1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_ExteriorBorder_Straight1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_exteriorborder_straight2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_ExteriorBorder_Straight2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_metalfence_ornament",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_MetalFence_Ornament.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_metalfence_simple",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_MetalFence_Simple.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_support",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Support.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_vine1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Vine1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_vine2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Vine2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_vine4",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Vine4.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_vine5",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Vine5.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_vine6",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Vine6.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_vine9",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Vine9.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_wagon",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_Wagon.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_woodenfence_extension1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_WoodenFence_Extension1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_woodenfence_extension2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_WoodenFence_Extension2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "prop_woodenfence_single",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Prop_WoodenFence_Single.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_2x4_roundtile",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_2x4_RoundTile.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_dormer_roundtile",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Dormer_RoundTile.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_frontsupports",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_FrontSupports.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_front_brick2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_front_brick4",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick4.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_front_brick4_half_l",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick4_Half_L.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_front_brick4_half_r",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick4_Half_R.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_front_brick6",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick6.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_front_brick6_half_l",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick6_Half_L.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_front_brick6_half_r",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick6_Half_R.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_front_brick8",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick8.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_front_brick8_half_l",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick8_Half_L.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_front_brick8_half_r",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick8_Half_R.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_log",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Log.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_modular_roundtiles",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Modular_RoundTiles.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtile_2x1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTile_2x1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtile_2x1_long",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTile_2x1_Long.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_4x4",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_4x4.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_4x6",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_4x6.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_4x8",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_4x8.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_6x10",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x10.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_6x12",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x12.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_6x14",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x14.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_6x4",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x4.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_6x6",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x6.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_6x8",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x8.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_8x10",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_8x10.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_8x12",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_8x12.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_8x14",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_8x14.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_roundtiles_8x8",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_8x8.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_support2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Support2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_tower_roundtiles",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Tower_RoundTiles.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_wooden_2x1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_wooden_2x1_center",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Center.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_wooden_2x1_center_mirror",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Center_Mirror.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_wooden_2x1_corner",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Corner.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_wooden_2x1_l",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_L.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_wooden_2x1_middle",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Middle.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "roof_wooden_2x1_r",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_R.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stair_interior_rails",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stair_Interior_Rails.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stair_interior_simple",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stair_Interior_Simple.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stair_interior_solid",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stair_Interior_Solid.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stair_interior_solidextended",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stair_Interior_SolidExtended.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_nofirststep",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_NoFirstStep.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_platform",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Platform.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_platform45",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Platform45.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_platform45clean",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Platform45Clean.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_platformu",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_PlatformU.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_sideplatform",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_SidePlatform.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_sides",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Sides.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_sides45",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Sides45.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_sidesu",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_SidesU.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_singleside",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_SingleSide.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_singlesidethick",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_SingleSideThick.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_straight",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Straight.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_straight_center",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Straight_Center.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_straight_l",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Straight_L.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stairs_exterior_straight_r",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Straight_R.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_arch",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Arch.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_bottomcover",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_BottomCover.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_door_flat",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Door_Flat.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_door_round",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Door_Round.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_door_roundinset",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Door_RoundInset.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_straight",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Straight.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_straight_base",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Straight_Base.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_straight_l",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Straight_L.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_straight_r",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Straight_R.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_window_thin_round",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Thin_Round.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_window_wide_flat",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_window_wide_flat2",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Flat2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_window_wide_round",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Round.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_plaster_woodgrid",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_WoodGrid.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_unevenbrick_door_flat",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Door_Flat.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_unevenbrick_door_round",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Door_Round.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_unevenbrick_straight",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Straight.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_unevenbrick_window_thin_round",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Window_Thin_Round.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_unevenbrick_window_wide_flat",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Window_Wide_Flat.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "wall_unevenbrick_window_wide_round",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Window_Wide_Round.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "windowshutters_thin_flat_closed",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Thin_Flat_Closed.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "windowshutters_thin_flat_open",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Thin_Flat_Open.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "windowshutters_thin_round_closed",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Thin_Round_Closed.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "windowshutters_thin_round_open",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Thin_Round_Open.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "windowshutters_wide_flat_closed",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Wide_Flat_Closed.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "windowshutters_wide_flat_open",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Wide_Flat_Open.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "windowshutters_wide_round_closed",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Wide_Round_Closed.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "windowshutters_wide_round_open",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Wide_Round_Open.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "window_roof_thin",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Window_Roof_Thin.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "window_roof_wide",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Window_Roof_Wide.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "window_thin_flat1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Window_Thin_Flat1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "window_thin_round1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Window_Thin_Round1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "window_wide_flat1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Window_Wide_Flat1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "window_wide_round1",
+        "path": "models/medieval_village/Medieval Village MegaKit[Standard]/glTF/Window_Wide_Round1.gltf",
+        "license": "CC0 (Quaternius)"
+      }
+    ],
+    "fantasy_props": [
+      {
+        "name": "anvil",
+        "path": "models/fantasy_props/Exports/glTF/Anvil.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "anvil_log",
+        "path": "models/fantasy_props/Exports/glTF/Anvil_Log.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "axe_bronze",
+        "path": "models/fantasy_props/Exports/glTF/Axe_Bronze.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bag",
+        "path": "models/fantasy_props/Exports/glTF/Bag.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "banner_1",
+        "path": "models/fantasy_props/Exports/glTF/Banner_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "banner_1_cloth",
+        "path": "models/fantasy_props/Exports/glTF/Banner_1_Cloth.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "banner_2",
+        "path": "models/fantasy_props/Exports/glTF/Banner_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "banner_2_cloth",
+        "path": "models/fantasy_props/Exports/glTF/Banner_2_Cloth.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "barrel",
+        "path": "models/fantasy_props/Exports/glTF/Barrel.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "barrel_apples",
+        "path": "models/fantasy_props/Exports/glTF/Barrel_Apples.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "barrel_holder",
+        "path": "models/fantasy_props/Exports/glTF/Barrel_Holder.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bed_twin1",
+        "path": "models/fantasy_props/Exports/glTF/Bed_Twin1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bed_twin2",
+        "path": "models/fantasy_props/Exports/glTF/Bed_Twin2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bench",
+        "path": "models/fantasy_props/Exports/glTF/Bench.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bookgroup_medium_1",
+        "path": "models/fantasy_props/Exports/glTF/BookGroup_Medium_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bookgroup_medium_2",
+        "path": "models/fantasy_props/Exports/glTF/BookGroup_Medium_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bookgroup_medium_3",
+        "path": "models/fantasy_props/Exports/glTF/BookGroup_Medium_3.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bookgroup_small_1",
+        "path": "models/fantasy_props/Exports/glTF/BookGroup_Small_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bookgroup_small_2",
+        "path": "models/fantasy_props/Exports/glTF/BookGroup_Small_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bookgroup_small_3",
+        "path": "models/fantasy_props/Exports/glTF/BookGroup_Small_3.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bookstand",
+        "path": "models/fantasy_props/Exports/glTF/BookStand.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "book_5",
+        "path": "models/fantasy_props/Exports/glTF/Book_5.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "book_7",
+        "path": "models/fantasy_props/Exports/glTF/Book_7.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "book_simplified_single",
+        "path": "models/fantasy_props/Exports/glTF/Book_Simplified_Single.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "book_stack_1",
+        "path": "models/fantasy_props/Exports/glTF/Book_Stack_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "book_stack_2",
+        "path": "models/fantasy_props/Exports/glTF/Book_Stack_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bookcase_2",
+        "path": "models/fantasy_props/Exports/glTF/Bookcase_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bottle_1",
+        "path": "models/fantasy_props/Exports/glTF/Bottle_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bucket_metal",
+        "path": "models/fantasy_props/Exports/glTF/Bucket_Metal.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "bucket_wooden_1",
+        "path": "models/fantasy_props/Exports/glTF/Bucket_Wooden_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "cabinet",
+        "path": "models/fantasy_props/Exports/glTF/Cabinet.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "cage_small",
+        "path": "models/fantasy_props/Exports/glTF/Cage_Small.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "candlestick",
+        "path": "models/fantasy_props/Exports/glTF/CandleStick.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "candlestick_stand",
+        "path": "models/fantasy_props/Exports/glTF/CandleStick_Stand.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "candlestick_triple",
+        "path": "models/fantasy_props/Exports/glTF/CandleStick_Triple.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "candle_1",
+        "path": "models/fantasy_props/Exports/glTF/Candle_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "candle_2",
+        "path": "models/fantasy_props/Exports/glTF/Candle_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "carrot",
+        "path": "models/fantasy_props/Exports/glTF/Carrot.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "cauldron",
+        "path": "models/fantasy_props/Exports/glTF/Cauldron.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "chain_coil",
+        "path": "models/fantasy_props/Exports/glTF/Chain_Coil.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "chair_1",
+        "path": "models/fantasy_props/Exports/glTF/Chair_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "chalice",
+        "path": "models/fantasy_props/Exports/glTF/Chalice.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "chandelier",
+        "path": "models/fantasy_props/Exports/glTF/Chandelier.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "chest_wood",
+        "path": "models/fantasy_props/Exports/glTF/Chest_Wood.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "coin",
+        "path": "models/fantasy_props/Exports/glTF/Coin.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "coin_pile",
+        "path": "models/fantasy_props/Exports/glTF/Coin_Pile.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "coin_pile_2",
+        "path": "models/fantasy_props/Exports/glTF/Coin_Pile_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "crate_metal",
+        "path": "models/fantasy_props/Exports/glTF/Crate_Metal.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "crate_wooden",
+        "path": "models/fantasy_props/Exports/glTF/Crate_Wooden.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "dummy",
+        "path": "models/fantasy_props/Exports/glTF/Dummy.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "farmcrate_apple",
+        "path": "models/fantasy_props/Exports/glTF/FarmCrate_Apple.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "farmcrate_carrot",
+        "path": "models/fantasy_props/Exports/glTF/FarmCrate_Carrot.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "farmcrate_empty",
+        "path": "models/fantasy_props/Exports/glTF/FarmCrate_Empty.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "key_gold",
+        "path": "models/fantasy_props/Exports/glTF/Key_Gold.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "key_metal",
+        "path": "models/fantasy_props/Exports/glTF/Key_Metal.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "lantern_wall",
+        "path": "models/fantasy_props/Exports/glTF/Lantern_Wall.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "mug",
+        "path": "models/fantasy_props/Exports/glTF/Mug.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "nightstand_shelf",
+        "path": "models/fantasy_props/Exports/glTF/Nightstand_Shelf.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "peg_rack",
+        "path": "models/fantasy_props/Exports/glTF/Peg_Rack.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "pickaxe_bronze",
+        "path": "models/fantasy_props/Exports/glTF/Pickaxe_Bronze.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "pot_1",
+        "path": "models/fantasy_props/Exports/glTF/Pot_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "pot_1_lid",
+        "path": "models/fantasy_props/Exports/glTF/Pot_1_Lid.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "potion_1",
+        "path": "models/fantasy_props/Exports/glTF/Potion_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "potion_2",
+        "path": "models/fantasy_props/Exports/glTF/Potion_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "potion_4",
+        "path": "models/fantasy_props/Exports/glTF/Potion_4.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "pouch_large",
+        "path": "models/fantasy_props/Exports/glTF/Pouch_Large.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "rope_1",
+        "path": "models/fantasy_props/Exports/glTF/Rope_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "rope_2",
+        "path": "models/fantasy_props/Exports/glTF/Rope_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "rope_3",
+        "path": "models/fantasy_props/Exports/glTF/Rope_3.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "scroll_1",
+        "path": "models/fantasy_props/Exports/glTF/Scroll_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "scroll_2",
+        "path": "models/fantasy_props/Exports/glTF/Scroll_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "shelf_arch",
+        "path": "models/fantasy_props/Exports/glTF/Shelf_Arch.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "shelf_simple",
+        "path": "models/fantasy_props/Exports/glTF/Shelf_Simple.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "shelf_small_bottles",
+        "path": "models/fantasy_props/Exports/glTF/Shelf_Small_Bottles.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "shield_wooden",
+        "path": "models/fantasy_props/Exports/glTF/Shield_Wooden.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "smallbottle",
+        "path": "models/fantasy_props/Exports/glTF/SmallBottle.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "smallbottles_1",
+        "path": "models/fantasy_props/Exports/glTF/SmallBottles_1.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stall_cart_empty",
+        "path": "models/fantasy_props/Exports/glTF/Stall_Cart_Empty.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stall_empty",
+        "path": "models/fantasy_props/Exports/glTF/Stall_Empty.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "stool",
+        "path": "models/fantasy_props/Exports/glTF/Stool.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "sword_bronze",
+        "path": "models/fantasy_props/Exports/glTF/Sword_Bronze.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "table_fork",
+        "path": "models/fantasy_props/Exports/glTF/Table_Fork.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "table_knife",
+        "path": "models/fantasy_props/Exports/glTF/Table_Knife.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "table_large",
+        "path": "models/fantasy_props/Exports/glTF/Table_Large.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "table_plate",
+        "path": "models/fantasy_props/Exports/glTF/Table_Plate.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "table_spoon",
+        "path": "models/fantasy_props/Exports/glTF/Table_Spoon.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "torch_metal",
+        "path": "models/fantasy_props/Exports/glTF/Torch_Metal.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "vase_2",
+        "path": "models/fantasy_props/Exports/glTF/Vase_2.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "vase_4",
+        "path": "models/fantasy_props/Exports/glTF/Vase_4.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "vase_rubble_medium",
+        "path": "models/fantasy_props/Exports/glTF/Vase_Rubble_Medium.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "weaponstand",
+        "path": "models/fantasy_props/Exports/glTF/WeaponStand.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "whetstone",
+        "path": "models/fantasy_props/Exports/glTF/Whetstone.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "workbench",
+        "path": "models/fantasy_props/Exports/glTF/Workbench.gltf",
+        "license": "CC0 (Quaternius)"
+      },
+      {
+        "name": "workbench_drawers",
+        "path": "models/fantasy_props/Exports/glTF/Workbench_Drawers.gltf",
+        "license": "CC0 (Quaternius)"
+      }
+    ]
+  }
+}
